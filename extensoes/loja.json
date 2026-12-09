@@ -1,0 +1,31 @@
+{
+  "holota/retorno-de-paciente": {
+    "publisher_label": "Holota",
+    "repository": "https://github.com/HOLORTA/holota-crm",
+    "tags": [
+      "clinica",
+      "retorno",
+      "agenda"
+    ],
+    "published_at": "2026-09-18"
+  },
+  "holota/carrinho-abandonado": {
+    "publisher_label": "Holota",
+    "repository": "https://github.com/HOLORTA/holota-crm",
+    "tags": [
+      "ecommerce",
+      "vendas",
+      "recuperacao"
+    ],
+    "published_at": "2026-09-18"
+  },
+  "holota/primeira-semana": {
+    "publisher_label": "Holota",
+    "repository": "https://github.com/HOLORTA/holota-crm",
+    "tags": [
+      "equipe",
+      "treinamento"
+    ],
+    "published_at": "2026-09-18"
+  }
+}
