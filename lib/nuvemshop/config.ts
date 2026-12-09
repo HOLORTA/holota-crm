@@ -10,7 +10,7 @@
 
 export const NUVEMSHOP_AUTH_BASE = "https://www.tiendanube.com";
 export const NUVEMSHOP_API_BASE = "https://api.tiendanube.com/v1";
-export const APP_USER_AGENT = "HOLOTA CRM (https://github.com/HOLORTA/holota-crm)";
+export const APP_USER_AGENT = "HolotaCRM";
 
 export interface NuvemshopConfig {
   appId: string;

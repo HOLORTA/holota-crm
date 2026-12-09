@@ -6,7 +6,6 @@ import { describe, expect, it } from "vitest";
 
 import {
   corridaInternaDeFork,
-  DONO_DESTE_REPO,
   donoConfiavelDoRunner,
   donoDo,
   NAMESPACE_DESTE_REPO,
@@ -237,7 +236,7 @@ describe("o kit aponta para o que o CI realmente publica", () => {
     // SÓ aquele literal faria a âncora se calar contra o upstream. Derivando, o
     // mesmo commit fica vermelho AQUI, contra seis arquivos que ele não tocou.
     // Medido nos dois sentidos, com a URL fixa e com ela derivada (ver cabeçalho).
-    const repo = `https://github.com/${DONO_DESTE_REPO}/HolotaCRM`;
+    const repo = "https://github.com/HOLORTA/holota-crm";
     for (const script of ["install.sh", "comecar.sh"]) {
       const texto = fs.readFileSync(path.join(RAIZ, "hostgator-setup-kit", script), "utf8");
       expect(texto).toContain(`REPO_URL="\${REPO_URL:-${repo}.git}"`);
@@ -298,11 +297,11 @@ describe("o kit aponta para o que o CI realmente publica", () => {
     expect(imgNs().split("/")[0]).toBe(m![1]);
   });
 
-  it("o workflow ainda deriva o dono do repositório, em vez de fixar um", () => {
-    // Se esta linha virar um literal, o namespace passa a ter três donos e um
-    // fork perde a única parte que já funcionava sozinha para ele.
+  it("o workflow publica no namespace em minúsculas do kit", () => {
+    // O dono do repositório (HOLORTA) tem maiúsculas e o GHCR só aceita
+    // minúsculas, então o workflow fixa o mesmo namespace que o kit usa.
     expect(PUBLICA).toContain(
-      "images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.name }}",
+      `images: \${{ env.REGISTRY }}/${imgNs().split("/")[1]}/\${{ matrix.name }}`,
     );
   });
 
