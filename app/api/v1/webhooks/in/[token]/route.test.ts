@@ -530,7 +530,7 @@ describe("as bordas do portão 3 (#3366)", () => {
  * os handlers de verdade.
  */
 describe("captação passa `manterForaDaLista` nas três escritas (#3508)", () => {
-  const ENVIO_COM_OPCAO = { nome: "Joana", telefone: "+553****3302", estado: "sao paulo" };
+  const ENVIO_COM_OPCAO = { nome: "Joana", telefone: "+553****0002", estado: "sao paulo" };
 
   it("criação: o valor do formulário chega ao handler, e a opção vai junto", async () => {
     m.fonte = { ...FONTE, reuse_open_lead_on_capture: false };

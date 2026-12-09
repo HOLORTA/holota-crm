@@ -50,7 +50,7 @@ function estado(): EstadoDaTelaDoAvisoDeAgendamento {
       ligado: true,
       atualizado_em: "2026-10-25T12:00:00.000Z",
     },
-    aviso_de_caso: { destino_mascarado: "+55 31 9****-6398", channel_session_id: CONEXAO_DO_CASO },
+    aviso_de_caso: { destino_mascarado: "+55 31 9****-0001", channel_session_id: CONEXAO_DO_CASO },
     conexoes: [
       { id: CONEXAO_PROPRIA, nome: "Agenda", status: "WORKING", aceitaMensagemLivre: true },
       { id: CONEXAO_DO_CASO, nome: "Plantão", status: "WORKING", aceitaMensagemLivre: true },

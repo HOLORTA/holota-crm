@@ -237,8 +237,8 @@ describe("encontrarContatosDuplicados: WhatsApp", () => {
     // motivo `telefone` já cobre. Marcá-la como WhatsApp faria todo par de telefone
     // dizer "WhatsApp" na tela, e o rótulo perderia o sentido.
     const grupos = encontrarContatosDuplicados([
-      contato("a", { phone_number: "+553****6398", wa_identity: "phone:+553****6398" }),
-      contato("b", { phone_number: "+553****6398", wa_identity: "phone:+553****6398" }),
+      contato("a", { phone_number: "+553****0001", wa_identity: "phone:+553****0001" }),
+      contato("b", { phone_number: "+553****0001", wa_identity: "phone:+553****0001" }),
     ]);
     expect(grupos[0]!.motivos).toEqual(["telefone"]);
   });

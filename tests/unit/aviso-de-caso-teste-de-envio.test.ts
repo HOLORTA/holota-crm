@@ -80,7 +80,7 @@ describe("o caminho feliz", () => {
 
     expect(r.enviado).toBe(true);
     if (!r.enviado) return;
-    expect(r.destinoMascarado).toBe("••••6398");
+    expect(r.destinoMascarado).toBe("••••0001");
     // O número inteiro NUNCA volta para a tela: quem pediu o teste é admin, mas
     // a resposta de uma rota entra em log de proxy e em aba aberta.
     expect(JSON.stringify(r)).not.toContain("991110001");

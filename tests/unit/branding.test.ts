@@ -12,7 +12,7 @@ describe("resolveBranding", () => {
     expect(resolveBranding(undefined, undefined)).toEqual({
       name: DEFAULT_APP_NAME,
       logoUrl: null,
-      initial: "D",
+      initial: "H",
     });
   });
 
@@ -131,7 +131,7 @@ describe("nome do arquivo de códigos de recuperação", () => {
   it("deriva o prefixo da marca, sem acento e sem espaço", () => {
     expect(prefixoDoArquivo("Vendas Turbo")).toBe("vendas-turbo");
     expect(prefixoDoArquivo("Ótima Gestão")).toBe("otima-gestao");
-    expect(prefixoDoArquivo(DEFAULT_APP_NAME)).toBe("holotacrm");
+    expect(prefixoDoArquivo(DEFAULT_APP_NAME)).toBe("holota-crm");
   });
 
   it("não devolve hífen pendurado nem repetido", () => {
@@ -586,7 +586,7 @@ describe("catraca de marca hardcoded", () => {
     expect(marcasNoTexto(`a.download = "holotacrm-recovery-codes.txt";`)).toEqual([
       "holotacrm-recovery-codes.txt",
     ]);
-    expect(marcasNoTexto(`href="mailto:suporte@example.com"`)).toEqual(["suporte@example.com"]);
+    expect(marcasNoTexto(`href="mailto:suporte@holota.com.br"`)).toEqual(["suporte@holota.com.br"]);
     expect(marcasNoTexto(`const k = "sb-HOLOTA-auth";`)).toEqual(["sb-holota-auth"]);
   });
 
@@ -595,7 +595,7 @@ describe("catraca de marca hardcoded", () => {
     // procurar `//` em qualquer posição da linha esconderia justamente a URL.
     expect(marcasNoTexto(`  // fala do HolotaCRM`)).toEqual([]);
     expect(marcasNoTexto(` * fala do HolotaCRM`)).toEqual([]);
-    expect(marcasNoTexto(`const u = "https://example.com/x";`)).toEqual(["example.com"]);
+    expect(marcasNoTexto(`const u = "https://holota.com.br/x";`)).toEqual(["holota.com.br"]);
     expect(marcasNoTexto(`fetch(url); // manda pro HolotaCRM`)).toEqual(["holotacrm"]);
   });
 

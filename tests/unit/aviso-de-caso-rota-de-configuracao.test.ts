@@ -224,7 +224,7 @@ describe("PUT — salvar a configuração", () => {
       metadata: Record<string, unknown>;
     };
     expect(entrada.action).toBe("ai.case_alert_settings_changed");
-    expect(entrada.metadata.destino_mascarado).toBe("••••6398");
+    expect(entrada.metadata.destino_mascarado).toBe("••••0001");
     expect(entrada.metadata).toMatchObject({ trocou_numero: true, antes_ligado: false, depois_ligado: true });
     // `api_audit_log` é append-only e a cascata de LGPD não o alcança: o que
     // entra ali fica para sempre.
@@ -332,7 +332,7 @@ describe("POST /teste — o botão que manda de verdade", () => {
     });
     vi.mocked(enviarAvisoDeTeste).mockResolvedValue({
       enviado: true,
-      destinoMascarado: "••••6398",
+      destinoMascarado: "••••0001",
       externalId: null,
     });
     await TESTE(req());
@@ -369,7 +369,7 @@ describe("POST /teste — o botão que manda de verdade", () => {
     };
     expect(entrada.action).toBe("ai.case_alert_test_sent");
     expect(entrada.metadata).toMatchObject({
-      destino_mascarado: "••••6398",
+      destino_mascarado: "••••0001",
       enviado: false,
       motivo: "canal_desconectado",
     });

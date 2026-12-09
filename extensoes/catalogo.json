@@ -27,8 +27,8 @@
         "navigation.inbox",
         "navigation.kanban"
       ],
-      "sha256": "54e78e246a2c7a9e788cfafe4347c66e7bd38e30a5daf80c6515a177acd94174",
-      "byte_length": 3928,
+      "sha256": "24f2db75f094e4f93f5d8afa411286ed4b986701aefc0eba0835352edf8f93d9",
+      "byte_length": 3926,
       "publisher_label": "Holota",
       "repository": "https://github.com/HOLORTA/holota-crm",
       "tags": [
@@ -63,8 +63,8 @@
         "navigation.tasks",
         "navigation.contacts"
       ],
-      "sha256": "a501e34fbeee4dbe5beaee0249f6440602edee1975638f0c4ad69480903ba4ad",
-      "byte_length": 3323,
+      "sha256": "eb3bd577fa96dc2fd3892e0bf07b0cc313af9c69d13e158713035615c87204ed",
+      "byte_length": 3321,
       "publisher_label": "Holota",
       "repository": "https://github.com/HOLORTA/holota-crm",
       "tags": [
@@ -98,8 +98,8 @@
         "navigation.inbox",
         "navigation.agenda"
       ],
-      "sha256": "fb65a77b8420899b16b059ffd954b597864df23b2f1827bcd11913e56f56cc3e",
-      "byte_length": 3523,
+      "sha256": "fdfcff566330ad8aa065508abfb7f345042466e5c01af7cb080a3099c8df6390",
+      "byte_length": 3521,
       "publisher_label": "Holota",
       "repository": "https://github.com/HOLORTA/holota-crm",
       "tags": [

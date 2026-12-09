@@ -234,7 +234,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v6
         with:
-          images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.name }}
+          images: ${{ env.REGISTRY }}/holorta/${{ matrix.name }}
           flavor: |
             latest=false
             suffix=-${{ matrix.arch }},onlatest=true
@@ -330,7 +330,7 @@ jobs:
           # Pelo DIGEST: é exatamente o byte que este job empurrou, não uma tag que
           # outro run pode ter movido entretanto.
           bash scripts/verifica-build-id.sh \
-            "${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.name }}@${{ steps.build.outputs.digest }}"
+            "${{ env.REGISTRY }}/holorta/${{ matrix.name }}@${{ steps.build.outputs.digest }}"
 
   juntar-manifestos:
     needs: [build-and-push]
@@ -360,10 +360,10 @@ jobs:
         uses: docker/metadata-action@v6
         with:
           images: |
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/holotacrm
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/holota-worker
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/holota-scheduler
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/holota-voice-agent
+            ${{ env.REGISTRY }}/holorta/holotacrm
+            ${{ env.REGISTRY }}/holorta/holota-worker
+            ${{ env.REGISTRY }}/holorta/holota-scheduler
+            ${{ env.REGISTRY }}/holorta/holota-voice-agent
           flavor: latest=false
           tags: |
             type=ref,event=branch

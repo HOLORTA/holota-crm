@@ -332,7 +332,7 @@ describe("a lista de entregas", () => {
             id: "e1",
             case_id: "c1",
             update_event_id: null,
-            destino_mascarado: "••••6398",
+            destino_mascarado: "••••0001",
             status: "falhou",
             erro_codigo: "teto_diario_do_numero",
             tentativas: 3,
@@ -343,7 +343,7 @@ describe("a lista de entregas", () => {
             id: "e2",
             case_id: "c1",
             update_event_id: "u1",
-            destino_mascarado: "••••6398",
+            destino_mascarado: "••••0001",
             status: "enviado",
             erro_codigo: null,
             tentativas: 1,
@@ -354,7 +354,7 @@ describe("a lista de entregas", () => {
       }),
     );
     const lista = screen.getByTestId("lista-de-entregas");
-    expect(lista.textContent).toContain("••••6398");
+    expect(lista.textContent).toContain("••••0001");
     expect(lista.textContent).toContain("limite diário do período de aquecimento");
     expect(lista.querySelectorAll("li")[0]?.textContent).toContain("Abertura");
     expect(lista.querySelectorAll("li")[1]?.textContent).toContain("Resposta do cliente");

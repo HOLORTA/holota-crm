@@ -58,7 +58,7 @@ import { descricaoDoEvento } from "@/lib/agenda/contexto-do-negocio";
  * dali, todo evento criado antes da troca de marca deixaria de ser reconhecido.
  * O sintoma seria compromisso fantasma ocupando horário, sem erro nenhum.
  */
-export const SUFIXO_ICAL_UID = "example.com";
+export const SUFIXO_ICAL_UID = "holota.app";
 
 /** Prefixo das `extendedProperties.private` que carregam a identidade do tenant. */
 export const PREFIXO_PROPRIEDADE = "holota";

@@ -56,7 +56,7 @@ services:
     # default é quem NÃO tem APP_IMAGE no .env — avaliação, ou um .env que
     # perdeu a chave. Nenhum desses casos quer código não lançado; quem quiser o
     # topo da main pede `APP_IMAGE=…:latest` explicitamente.
-    image: ${APP_IMAGE:-ghcr.io/holorta/holota-crm:stable}
+    image: ${APP_IMAGE:-ghcr.io/holorta/holotacrm:stable}
     pull_policy: ${APP_PULL_POLICY:-always}
     # SEM `build:` AO LADO, de propósito — e é assim que o portão do update.sh
     # é consultado. Medido no Compose: com `image:` + `build:` no mesmo bloco,

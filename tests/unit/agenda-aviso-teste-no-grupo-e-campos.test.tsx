@@ -82,7 +82,7 @@ afterEach(cleanup);
 
 describe("'Enviar teste' diz para onde foi", () => {
   it("número e grupo: a mensagem fala dos dois e a linha nomeia o grupo", async () => {
-    const r: ResultadoDoTesteDeAgendamento = { enviado: true, destinoMascarado: "••••6398", grupo: { enviado: true } };
+    const r: ResultadoDoTesteDeAgendamento = { enviado: true, destinoMascarado: "••••0001", grupo: { enviado: true } };
     testar.mockResolvedValue(r);
     resultado.atual = r;
     montar();
@@ -92,14 +92,14 @@ describe("'Enviar teste' diz para onde foi", () => {
       expect(toast.success).toHaveBeenCalledWith("Aviso de teste enviado ao número e ao grupo. Confira o WhatsApp."),
     );
     expect(screen.getByTestId("teste-enviado-para").textContent).toBe(
-      "Enviado para ••••6398 e para o grupo Equipe da agenda",
+      "Enviado para ••••0001 e para o grupo Equipe da agenda",
     );
   });
 
   it("grupo que falhou: o número segue enviado e a falha do grupo aparece à parte", async () => {
     testar.mockResolvedValue({
       enviado: true,
-      destinoMascarado: "••••6398",
+      destinoMascarado: "••••0001",
       grupo: { enviado: false, codigo: "falha_no_envio" },
     } satisfies ResultadoDoTesteDeAgendamento);
     montar();
@@ -134,9 +134,9 @@ describe("'Enviar teste' diz para onde foi", () => {
   });
 
   it("controle: sem grupo salvo, a linha fala só do número", () => {
-    resultado.atual = { enviado: true, destinoMascarado: "••••6398", grupo: null };
+    resultado.atual = { enviado: true, destinoMascarado: "••••0001", grupo: null };
     montar(estado({ grupo: null }));
-    expect(screen.getByTestId("teste-enviado-para").textContent).toBe("Enviado para ••••6398");
+    expect(screen.getByTestId("teste-enviado-para").textContent).toBe("Enviado para ••••0001");
   });
 });
 

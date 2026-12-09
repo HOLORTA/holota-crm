@@ -50,7 +50,7 @@ agente ficava parado.
 
 | serviço | imagem | criada |
 |---|---|---|
-| app | `ghcr.io/holorta/holota-crm:1.2.1` (registry) | 2026-08-12 |
+| app | `ghcr.io/holorta/holotacrm:1.2.1` (registry) | 2026-08-12 |
 | worker | `holotacrm-worker` (local, sem labels OCI) | **2026-07-31** |
 
 O contêiner do worker havia sido **reiniciado naquele mesmo dia** e continuava rodando a
@@ -181,7 +181,7 @@ worker → antes holota-u6c-worker (local, 7f53521f)
 
 ```
 .env depois da 1ª execução:
-  APP_IMAGE=ghcr.io/holorta/holota-crm:1.3.0     ← pinado
+  APP_IMAGE=ghcr.io/holorta/holotacrm:1.3.0     ← pinado
   WORKER_IMAGE                                        ← AUSENTE
 ```
 

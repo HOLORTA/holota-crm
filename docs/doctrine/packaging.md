@@ -245,7 +245,7 @@ default que preserva o comportamento anterior**; se ela precisa existir, quem a 
 `GET /api/v1/health` responde a versão real da imagem em execução.
 
 > **Vale a partir da próxima release.** Nenhuma imagem já publicada carrega
-> `APP_VERSION` — medido: `docker run --rm ghcr.io/holorta/holota-crm:1.2.1 node -e
+> `APP_VERSION` — medido: `docker run --rm ghcr.io/holorta/holotacrm:1.2.1 node -e
 > 'console.log(process.env.APP_VERSION)'` → `undefined`. Todo o parque instalado hoje
 > responde `desconhecido`, que é a resposta honesta e o motivo de o fallback não ser mais
 > um número plausível. O item 9 do checklist de release reprova contra a 1.2.1 de propósito.
@@ -442,7 +442,7 @@ do banco. É o passo que mais trava na estreia de uma imagem nova.
        Para cada uma, `docker buildx imagetools inspect` deve listar as duas plataformas.
        403 em alguma? Torne o pacote público ANTES de seguir
 [ ] 8. A imagem reporta a versão certa:
-       docker run --rm ghcr.io/holorta/holota-crm:X.Y.Z \
+       docker run --rm ghcr.io/holorta/holotacrm:X.Y.Z \
          node -e 'console.log(process.env.APP_VERSION)'   → X.Y.Z
 [ ] 9. O workflow de release gerou a GitHub Release e o CHANGELOG da versão;
        não crie uma segunda release manualmente
@@ -450,7 +450,7 @@ do banco. É o passo que mais trava na estreia de uma imagem nova.
         for i in holotacrm holota-worker holota-scheduler holota-voice-agent; do
           for t in X.Y.Z stable; do
             echo -n "$i:$t "; docker buildx imagetools inspect \
-              ghcr.io/HOLORTA/$i:$t --format '{{.Manifest.Digest}}'; done; done
+              ghcr.io/holorta/$i:$t --format '{{.Manifest.Digest}}'; done; done
         → o par de cada imagem tem que bater
         Não bateu? Alguma coisa republicou depois do push da tag. NÃO siga:
         um canal apontando para build diferente da versão é o invariante 3
@@ -510,7 +510,7 @@ parque instalado** percorre, e é o único que a suíte de CI não exercita.
 **2026-08-13 — o namespace fica em `HOLORTA`.** Uma consultoria externa recomendou criar
 uma org `holotacrm` e migrar, sob a premissa de que o compose apontava para uma org
 desvinculada do repo. A premissa era falsa: o compose sempre apontou para
-`ghcr.io/holorta/holota-crm`, que é o que o CI publica e o que está gravado no `.env` de
+`ghcr.io/holorta/holotacrm`, que é o que o CI publica e o que está gravado no `.env` de
 todo cliente instalado. A string `holotacrm/holotacrm` existia num único lugar — uma URL
 de `git clone` em `docs/deploy-selfhost/README.md`, que retornava 404. O conserto proporcional
 ao defeito foi essa linha. Racional completo no ADR.

@@ -46,7 +46,7 @@
  * reprova lá. Não remova essa derivação pensando que é redundante — ela é o que
  * torna a âncora não-falsificável de dentro do diff.
  */
-export const NAMESPACE_DESTE_REPO = "ghcr.io/HOLORTA";
+export const NAMESPACE_DESTE_REPO = "ghcr.io/holorta";
 
 /**
  * O dono de uma referência `<registry>/<dono>`.

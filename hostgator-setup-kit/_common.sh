@@ -2897,7 +2897,7 @@ ler_rodada_do_banco() {
 # `publish-image.yml` digam o mesmo. Se você é um fork, é lá que está a lista do
 # que trocar junto — e, desde 18/09/2026, o CI do SEU fork não cobra este valor:
 # a asserção só vale quando o dono do runner é o dono deste repositório.
-IMG_NS="ghcr.io/HOLORTA"
+IMG_NS="ghcr.io/holorta"
 IMG_APP="${IMG_NS}/holotacrm"
 IMG_WORKER="${IMG_NS}/holota-worker"
 IMG_SCHEDULER="${IMG_NS}/holota-scheduler"
@@ -2945,7 +2945,7 @@ ultima_versao_publicada() {
 # passe 5 da triagem.
 #
 # E o literal escapava da catraca por acidente: `namespace-das-imagens.test.ts`
-# procura a string contígua `ghcr.io/HOLORTA`, e a URL do token a parte em
+# procura a string contígua `ghcr.io/holorta`, e a URL do token a parte em
 # `ghcr.io/token?scope=repository:holorta/`.
 ghcr_status() {
   local img="$1" tag="$2" tok registry owner

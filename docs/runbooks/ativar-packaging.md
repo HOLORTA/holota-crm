@@ -136,7 +136,7 @@ for i in holotacrm holota-worker holota-scheduler; do
 done
 # esperado: 200 em todos
 
-docker run --rm ghcr.io/holorta/holota-crm:X.Y.Z \
+docker run --rm ghcr.io/holorta/holotacrm:X.Y.Z \
   node -e 'console.log(process.env.APP_VERSION)'
 # esperado: X.Y.Z   (antes desta release, `undefined` — nenhuma imagem publicada a carrega)
 ```
